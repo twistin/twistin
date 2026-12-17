@@ -1,4 +1,7 @@
-# Twistin
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img alt="Twistin: espectrograma de una nota de guitarra dibujado como matriz de puntos, un armónico por fila" src="assets/banner-light.png">
+</picture>
 
 Guitarrista clásico, profesor de conservatorio e investigador. Programo en el cruce entre la música, el sonido y la inteligencia artificial.
 
