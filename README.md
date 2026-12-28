@@ -9,6 +9,10 @@ Guitarrista clásico, profesor de conservatorio e investigador. Programo en el c
 - Hago el doctorado en Sociología en la UNED, sobre música e identidad en comunidades migrantes latinoamericanas en Galicia.
 - Hago live coding con SuperCollider.
 
+## Proyecto destacado
+
+- **[sc-coplayer](https://github.com/twistin/sc-coplayer)**: acompañante musical interactivo en tiempo real para macOS (C++20, JUCE 8 y SuperCollider). Escucha guitarra/micrófono y patrones de live coding por OSC, filtra la fuga acústica de los altavoces y responde en directo con variaciones diatónicas sincronizadas al pulso y cesión natural de turno.
+
 ## Inteligencia artificial y sonido
 
 - [arkhe](https://github.com/twistin/arkhe): asistente docente con IA.
